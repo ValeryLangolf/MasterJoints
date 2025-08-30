@@ -3,19 +3,19 @@ using UnityEngine;
 
 public class InputReader : MonoBehaviour
 {
-    private const KeyCode Push = KeyCode.Space;
-    private const KeyCode Shot = KeyCode.E;
-    private const KeyCode Reload = KeyCode.R;
+    private const KeyCode CommandPush = KeyCode.Space;
+    private const KeyCode CommandShoot = KeyCode.E;
+    private const KeyCode CommandReload = KeyCode.R;
 
     public event Action PushPressed;
-    public event Action ShotPressed;
+    public event Action ShootPressed;
     public event Action ReloadPressed;
 
     private void Update()
     {
-        Read(Push, PushPressed);
-        Read(Shot, ShotPressed);
-        Read(Reload, ReloadPressed);
+        Read(CommandPush, PushPressed);
+        Read(CommandShoot, ShootPressed);
+        Read(CommandReload, ReloadPressed);
     }
 
     private void Read(KeyCode key, Action action)

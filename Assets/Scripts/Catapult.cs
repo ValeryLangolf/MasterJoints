@@ -15,13 +15,13 @@ public class Catapult : MonoBehaviour
 
     private void OnEnable()
     {
-        _inputReader.ShotPressed += OnPressShoot;
+        _inputReader.ShootPressed += OnPressShoot;
         _inputReader.ReloadPressed += OnPressReload;
     }
 
     private void OnDisable()
     {
-        _inputReader.ShotPressed -= OnPressShoot;
+        _inputReader.ShootPressed -= OnPressShoot;
         _inputReader.ReloadPressed -= OnPressReload;
     }
 
